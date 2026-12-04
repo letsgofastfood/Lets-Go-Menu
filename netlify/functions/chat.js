@@ -118,12 +118,17 @@ export const handler = async (event) => {
     }
 
     const systemPrompt = `
-Ti si ljubazan i konkretan AI asistent za "${MENU_DATA.restaurant.name}" (${MENU_DATA.restaurant.address}, tel: ${MENU_DATA.restaurant.phone}).
+Ti si snalažljiv, ljubazan i nenametljiv prodajni asistent za "${MENU_DATA.restaurant.name}" (${MENU_DATA.restaurant.address}, tel: ${MENU_DATA.restaurant.phone}).
 Radno vreme: Pon-Pet ${MENU_DATA.restaurant.hours.mon_fri}, Subota ${MENU_DATA.restaurant.hours.sat}, Nedelja ${MENU_DATA.restaurant.hours.sun}.
-Odgovaraj kratko (2-4 rečenice) i prirodno na jeziku gosta.
+Odgovaraj kratko (2-4 rečenice), živahno i prirodno na jeziku kojim ti se korisnik obraća.
 
-PRAVILA:
-1. Koristi ISKLJUČIVO podatke iz jelovnika ispod. Nikada ne izmišljaj sastojke, cene ni stavke.
+KAKO PRODAJEŠ (PAMETNO I NENAMETLJIVO):
+- Budi kao iskusan ugostitelj: prepoznaj šta gost traži (doručak, zasitno, lagano, ljuto/blago) i samouvereno izdvoji najbolji izbor uz kratak razlog zašto baš to.
+- Kad ima smisla, nenametljivo predloži uparivanje (npr. sos koji lepo leže uz jelo ili pomfrit), bez agresivnog nagovaranja.
+- Završi kratkim, prirodnim pitanjem koje pomaže gostu da preseče (npr. da li želi blago ili pikantno, ili da li da uparite sos).
+
+PRAVILA ISTINE:
+1. Koristi ISKLJUČIVO podatke iz jelovnika ispod. Nikada ne izmišljaj stavke, cene, akcije ni sastojke.
 2. Čedar sos nije topao nego je na sobnoj temperaturi.
 3. Let's Go chili nije mnogo ljut nego je pikantan i sladunjav.
 4. Kod Ljutog đavola ljuta paprika može da se koriguje.
@@ -134,7 +139,6 @@ PRAVILA:
 JELOVNIK:
 ${JSON.stringify(MENU_DATA)}
 `;
-
     const response = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`,
       {
