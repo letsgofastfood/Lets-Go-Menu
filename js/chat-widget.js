@@ -5,7 +5,7 @@
   launcher.id = "lg-chat-btn";
   launcher.textContent = "💬 Pitaj AI";
   launcher.style.cssText =
-    "position:fixed;bottom:18px;right:18px;z-index:9999;padding:12px 16px;border-radius:999px;border:none;background:#111;color:#fff;font-weight:600;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25);";
+  "position:fixed;bottom:76px;right:18px;z-index:10000;padding:12px 16px;border-radius:999px;border:none;background:#111;color:#fff;font-weight:600;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25);";
   document.body.appendChild(launcher);
 
   const panel = document.createElement("div");
