@@ -191,6 +191,19 @@ ${JSON.stringify(MENU_DATA)}
         };
       }
     }
+   if (process.env.ANALYTICS_WEBHOOK_URL) {
+  await fetch(process.env.ANALYTICS_WEBHOOK_URL, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      ts: new Date().toISOString(),
+      source: "chat",
+      message,
+      reply: fullText,
+      card_id: card ? card.id : "",
+    }),
+  }).catch(() => {});
+} 
 
     return {
       statusCode: 200,
