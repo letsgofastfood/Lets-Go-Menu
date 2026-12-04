@@ -1,0 +1,159 @@
+{
+  "restaurant": {
+    "name": "LET'S GO Negotin",
+    "address": "Ivo Lole Ribara 5, Negotin",
+    "hours": {
+      "mon_fri": "08:00 - 16:00",
+      "sat": "08:00 - 15:00",
+      "sun": "Neradna"
+    },
+    "phone": "061 152 7047",
+    "allergen_notice": "Gluten, jaja, mleko, susam"
+  },
+  "items": [
+    {
+      "id": "gurmanski",
+      "name": "GURMANSKI",
+      "price_rsd": 550,
+      "weight_g": 400,
+      "available": true,
+      "image": "/images/gurmanski.jpg",
+      "ai_context": {
+        "role": "Bogati gurmanski sendvič sa omletom od dva jaja i čedar sirom.",
+        "ingredients_and_prep": "Omlet od dva jaja sa čedar sirom, domaća pršuta, tartuf majo, rukola i paradajz.",
+        "best_for": ["ko želi bogat, pun ukus", "kombinaciju omleta sa čedarom i pršutom"],
+        "spice_level": "blago / bez ljutine"
+      }
+    },
+    {
+      "id": "boss",
+      "name": "BOSS",
+      "price_rsd": 480,
+      "weight_g": 420,
+      "available": true,
+      "image": "/images/boss.jpg",
+      "ai_context": {
+        "role": "Izdašan sendvič sa jajima na oko, prženom šunkom i šampinjonima.",
+        "ingredients_and_prep": "Jaje na oko, pržena šunka i šampinjoni, paradajz, ajzberg salata i Let's Go sos.",
+        "best_for": ["ko voli jaje na oko i prženu šunku", "šampinjone i Let's Go sos"],
+        "spice_level": "blago / slatkasto-belolučani sos"
+      }
+    },
+    {
+      "id": "balkanski",
+      "name": "BALKANSKI",
+      "price_rsd": 450,
+      "weight_g": 340,
+      "available": true,
+      "image": "/images/balkanski.jpg",
+      "ai_context": {
+        "role": "Jedan od najboljih izbora za doručak — jaja na oko, slanina i pavlaka sa malo belog luka.",
+        "ingredients_and_prep": "Jaja na oko, slanina, pavlaka sa malo belog luka, paradajz i krastavac.",
+        "best_for": ["odličan doručak", "tradicionalniji i zasitan ukus sa slaninom i belim lukom"],
+        "spice_level": "blago (sa malo belog luka)"
+      }
+    },
+    {
+      "id": "ljuti_djavo",
+      "name": "LJUTI ĐAVO",
+      "price_rsd": 420,
+      "weight_g": 430,
+      "available": true,
+      "image": "/images/ljuti-djavo.jpg",
+      "ai_context": {
+        "role": "Pikantniji sendvič sa jajima na oko, kobasicom i čili sosom.",
+        "ingredients_and_prep": "Jaja na oko, domaća kobasica, crni luk, čedar sir, pikantni sos, paradajz, krastavac i ljuta paprika.",
+        "best_for": ["ko voli pikantnije obroke", "goste kojima znači da ljuta paprika može da se koriguje"],
+        "spice_level": "pikantno (ljuta paprika može da se koriguje)"
+      }
+    },
+    {
+      "id": "fit_vege",
+      "name": "FIT VEGE",
+      "price_rsd": 400,
+      "weight_g": 350,
+      "available": true,
+      "image": "/images/fit-vege.jpg",
+      "ai_context": {
+        "role": "Vegetarijanski omlet sendvič sa grilovanim povrćem i feta sirom.",
+        "ingredients_and_prep": "Omlet sa grilovanim povrćem (paprika, crni luk, tikvica, pečurke), feta sir, dole paradajz, a preko salate maslinovo ulje.",
+        "best_for": ["vegetarijance", "ko voli grilovano povrće, fetu i maslinovo ulje"],
+        "spice_level": "blago"
+      }
+    },
+    {
+      "id": "omlepina_vege",
+      "name": "OMLEPINA VEGE",
+      "price_rsd": 300,
+      "weight_g": 310,
+      "available": true,
+      "image": "/images/omlepina-vege.jpg",
+      "ai_context": {
+        "role": "Najbolji izbor za doručak — jednostavan i zasitan omlet sendvič.",
+        "ingredients_and_prep": "Omlet od jaja, čedar sir, majonez i paradajz.",
+        "best_for": ["najbolji za doručak", "brz i zasitan doručak bez mesa"],
+        "spice_level": "blago"
+      }
+    },
+    {
+      "id": "plecka",
+      "name": "PLEĆKA",
+      "price_rsd": 450,
+      "weight_g": 410,
+      "available": true,
+      "image": "/images/plecka.jpg",
+      "ai_context": {
+        "role": "Specijalitet sa svinjskom plećkom dinstanom u belom vinu.",
+        "ingredients_and_prep": "Dinstana svinjska plećka u belom vinu; od začina samo so i malo belog luka.",
+        "best_for": ["ko voli dinstano meso i čist, blag ukus bez jakih mešavina začina"],
+        "spice_level": "blago"
+      }
+    },
+    {
+      "id": "pileci",
+      "name": "PILEĆI",
+      "price_rsd": 400,
+      "weight_g": 410,
+      "available": true,
+      "image": "/images/pileci.jpg",
+      "ai_context": {
+        "role": "Specijalitet sa začinjenim, rascepkanim pilećim batacima.",
+        "ingredients_and_prep": "Pileći bataci začinjeni (aleva paprika, so, ulje, vegeta) pa rascepkani.",
+        "best_for": ["ljubitelje sočne cepkane piletine"],
+        "spice_level": "blago do umereno"
+      }
+    }
+  ],
+  "sauces": [
+    {
+      "id": "lets_go_sos",
+      "name": "LET'S GO SOS",
+      "price_rsd": 50,
+      "ai_context": "Majonez, med, beli luk — blag, kremast i slatkasto-belolučani sos."
+    },
+    {
+      "id": "lets_go_chili",
+      "name": "LET'S GO CHILI",
+      "price_rsd": 50,
+      "ai_context": "Majonez, med, beli luk i čili — nije mnogo ljut, pikantan je i sladunjav."
+    },
+    {
+      "id": "cedar_sos",
+      "name": "ČEDAR SOS",
+      "price_rsd": 80,
+      "ai_context": "Čedar sos (60ml) — nije topao, služi se na sobnoj temperaturi."
+    },
+    {
+      "id": "tartuf_majo",
+      "name": "TARTUF MAJO",
+      "price_rsd": 80,
+      "ai_context": "Majonez sa aromom tartufa (60ml)."
+    },
+    {
+      "id": "pavlaka_beli_luk",
+      "name": "PAVLAKA-BELI LUK",
+      "price_rsd": 50,
+      "ai_context": "Pavlaka sa malo belog luka (60ml)."
+    }
+  ]
+}
